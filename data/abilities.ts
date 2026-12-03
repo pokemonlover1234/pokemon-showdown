@@ -5120,7 +5120,7 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		onBasePowerPriority: 19,
 		onBasePower(basePower, attacker, defender, move) {
 			if ((attacker.status === 'psn' || attacker.status === 'tox') && move.category === 'Physical') {
-				return this.chainModify(1.5);
+				return this.chainModify(2);
 			}
 		},
 		flags: {},
@@ -6439,5 +6439,14 @@ export const Abilities: import('../sim/dex-abilities').AbilityDataTable = {
 		name: "Primal Armor",
 		rating: 5,
 		num: 232,
+	},
+	specialorder: {
+		onStart(pokemon) {
+			this.boost({ spa: 1 }, pokemon);
+		},
+		flags: {},
+		name: "Special Order",
+		rating: 4,
+		num: 234,
 	},
 };
