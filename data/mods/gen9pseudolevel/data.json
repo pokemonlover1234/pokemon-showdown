@@ -11222,6 +11222,7 @@
       "crosspoison",
       "rustyblade",
       "scaleshot",
+      "powerwhip",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -11896,6 +11897,7 @@
       "conversion2",
       "powerwhip",
       "gigaimpact",
+      "powerwhip",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -12837,6 +12839,7 @@
     },
     "addmoves": [
       "cryofreeze",
+      "mirrorcoat",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -12880,6 +12883,7 @@
       "spe": 50
     },
     "addmoves": [
+      "metalburst",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -16500,6 +16504,7 @@
     "addmoves": [
       "voltswitch",
       "flashcannon",
+      "selfdestruct",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -17698,7 +17703,8 @@
     "abilities": {
       "0": "Flame Body",
       "1": "Desolate Land",
-      "H": "Volcanic Surge"
+      "H": "Volcanic Surge",
+      "S": "Water Compaction"
     },
     "baseStats": {
       "hp": 95,
@@ -34663,6 +34669,7 @@
       "spe": 200
     },
     "addmoves": [
+      "safeguard",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -34705,6 +34712,7 @@
       "spe": 110
     },
     "addmoves": [
+      "safeguard",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -37695,7 +37703,8 @@
     "abilities": {
       "0": "Commander",
       "1": "Defiant",
-      "H": "Water Veil"
+      "H": "Water Veil",
+      "S": "Premium Grade"
     },
     "baseStats": {
       "hp": 90,
@@ -37738,7 +37747,8 @@
     "abilities": {
       "0": "Commander",
       "1": "Costar",
-      "H": "Water Compaction"
+      "H": "Water Compaction",
+      "S": "Premium Grade"
     },
     "baseStats": {
       "hp": 120,
@@ -37781,7 +37791,8 @@
     "abilities": {
       "0": "Commander",
       "1": "Unburden",
-      "H": "Swift Swim"
+      "H": "Swift Swim",
+      "S": "Premium Grade"
     },
     "baseStats": {
       "hp": 90,
