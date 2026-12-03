@@ -14594,6 +14594,7 @@
     "addmoves": [
       "behemothbash",
       "tachyoncutter",
+      "metalburst",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -14639,6 +14640,7 @@
       "icehammer",
       "sheercold",
       "cryofreeze",
+      "mirrorcoat",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -20698,6 +20700,7 @@
       "flashcannon",
       "hyperspacehole",
       "infestation",
+      "selfdestruct",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -21643,7 +21646,7 @@
       "Steel"
     ],
     "abilities": {
-      "0": "Flash Fire"
+      "0": "Water Compaction"
     },
     "baseStats": {
       "hp": 91,
@@ -38579,6 +38582,7 @@
       "electrify",
       "paraboliccharge",
       "discharge",
+      "safeguard",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -38625,7 +38629,7 @@
       "frostbreath",
       "incinerate",
       "paleowave",
-      "",
+      "safeguard",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -41223,7 +41227,7 @@
       "Water"
     ],
     "abilities": {
-      "0": "Adaptability"
+      "0": "Premium Grade"
     },
     "baseStats": {
       "hp": 68,
@@ -41264,7 +41268,7 @@
       "Water"
     ],
     "abilities": {
-      "0": "Mega Launcher"
+      "0": "Premium Grade"
     },
     "baseStats": {
       "hp": 68,
@@ -41305,7 +41309,7 @@
       "Water"
     ],
     "abilities": {
-      "0": "Rain Dish"
+      "0": "Premium Grade"
     },
     "baseStats": {
       "hp": 68,
