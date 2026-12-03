@@ -10382,23 +10382,23 @@
     "rmmoves": [],
     "requiredItem": ""
   },
-  "eeveegmax": {
+  "nulleon": {
     "restricted": false,
     "types": [
       "Normal"
     ],
     "abilities": {
-      "0": "Fur Coat",
+      "0": "Fluffy",
       "1": "Cute Charm",
-      "H": "Beast Boost"
+      "H": "Fur Coat"
     },
     "baseStats": {
-      "hp": 55,
-      "atk": 55,
-      "def": 50,
-      "spa": 45,
-      "spd": 65,
-      "spe": 55
+      "hp": 150,
+      "atk": 65,
+      "def": 75,
+      "spa": 75,
+      "spd": 95,
+      "spe": 65
     },
     "addmoves": [
       "terablast",
@@ -10897,6 +10897,7 @@
     "addmoves": [
       "voltswitch",
       "flashcannon",
+      "selfdestruct",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -21670,6 +21671,7 @@
       "crosspoison",
       "rustyblade",
       "scaleshot",
+      "powerwhip",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -24221,6 +24223,7 @@
     },
     "addmoves": [
       "cryofreeze",
+      "mirrorcoat",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -24264,6 +24267,7 @@
       "spe": 50
     },
     "addmoves": [
+      "metalburst",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -24306,6 +24310,7 @@
       "spe": 200
     },
     "addmoves": [
+      "safeguard",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -24348,6 +24353,7 @@
       "spe": 80
     },
     "addmoves": [
+      "safeguard",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -51930,6 +51936,48 @@
     "rmmoves": [],
     "requiredItem": ""
   },
+  "sandacondamega": {
+    "restricted": false,
+    "types": [
+      "Ground"
+    ],
+    "abilities": {
+      "0": "Sand Spit",
+      "1": "Shed Skin",
+      "H": "Sand Stream"
+    },
+    "baseStats": {
+      "hp": 72,
+      "atk": 137,
+      "def": 155,
+      "spa": 65,
+      "spd": 90,
+      "spe": 91
+    },
+    "addmoves": [
+      "terablast",
+      "hiddenpower",
+      "hiddenpowerbug",
+      "hiddenpowerdark",
+      "hiddenpowerdragon",
+      "hiddenpowerelectric",
+      "hiddenpowerfighting",
+      "hiddenpowerfire",
+      "hiddenpowerflying",
+      "hiddenpowerghost",
+      "hiddenpowergrass",
+      "hiddenpowerground",
+      "hiddenpowerice",
+      "hiddenpowerpoison",
+      "hiddenpowerpsychic",
+      "hiddenpowerrock",
+      "hiddenpowersteel",
+      "hiddenpowerwater",
+      "hiddenpowerastral"
+    ],
+    "rmmoves": [],
+    "requiredItem": ""
+  },
   "cramorant": {
     "restricted": false,
     "types": [
@@ -54421,6 +54469,49 @@
       "spa": 120,
       "spd": 50,
       "spe": 85
+    },
+    "addmoves": [
+      "terablast",
+      "hiddenpower",
+      "hiddenpowerbug",
+      "hiddenpowerdark",
+      "hiddenpowerdragon",
+      "hiddenpowerelectric",
+      "hiddenpowerfighting",
+      "hiddenpowerfire",
+      "hiddenpowerflying",
+      "hiddenpowerghost",
+      "hiddenpowergrass",
+      "hiddenpowerground",
+      "hiddenpowerice",
+      "hiddenpowerpoison",
+      "hiddenpowerpsychic",
+      "hiddenpowerrock",
+      "hiddenpowersteel",
+      "hiddenpowerwater",
+      "hiddenpowerastral"
+    ],
+    "rmmoves": [],
+    "requiredItem": ""
+  },
+  "dreepy": {
+    "restricted": false,
+    "types": [
+      "Dragon",
+      "Ghost"
+    ],
+    "abilities": {
+      "0": "Clear Body",
+      "1": "Infiltrator",
+      "H": "Cursed Body"
+    },
+    "baseStats": {
+      "hp": 28,
+      "atk": 60,
+      "def": 30,
+      "spa": 40,
+      "spd": 30,
+      "spe": 82
     },
     "addmoves": [
       "terablast",
@@ -59142,7 +59233,7 @@
       "Water"
     ],
     "abilities": {
-      "0": "Commander",
+      "0": "Premium Grade",
       "1": "Defiant",
       "H": "Water Veil"
     },
@@ -59185,7 +59276,7 @@
       "Water"
     ],
     "abilities": {
-      "0": "Commander",
+      "0": "Premium Grade",
       "1": "Costar",
       "H": "Water Compaction"
     },
@@ -59228,7 +59319,7 @@
       "Water"
     ],
     "abilities": {
-      "0": "Commander",
+      "0": "Premium Grade",
       "1": "Unburden",
       "H": "Swift Swim"
     },
