@@ -41,7 +41,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "charmander": {
     "restricted": false,
@@ -85,7 +86,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "squirtle": {
     "restricted": false,
@@ -130,7 +132,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "caterpie": {
     "restricted": false,
@@ -173,7 +176,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "weedle": {
     "restricted": false,
@@ -218,7 +222,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pidgey": {
     "restricted": false,
@@ -264,7 +269,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rattata": {
     "restricted": false,
@@ -311,7 +317,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rattataalola": {
     "restricted": false,
@@ -360,7 +367,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "spearow": {
     "restricted": false,
@@ -407,7 +415,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "ekans": {
     "restricted": false,
@@ -455,7 +464,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pichu": {
     "restricted": false,
@@ -499,7 +509,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pichuspikyeared": {
     "restricted": false,
@@ -543,7 +554,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sandshrew": {
     "restricted": false,
@@ -584,7 +596,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sandshrewalola": {
     "restricted": false,
@@ -626,7 +639,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "nidoranf": {
     "restricted": false,
@@ -671,7 +685,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "nidoranm": {
     "restricted": false,
@@ -716,7 +731,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cleffa": {
     "restricted": false,
@@ -760,7 +776,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "vulpix": {
     "restricted": false,
@@ -803,7 +820,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "vulpixalola": {
     "restricted": false,
@@ -849,7 +867,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "igglybuff": {
     "restricted": false,
@@ -895,7 +914,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "zubat": {
     "restricted": false,
@@ -944,7 +964,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "oddish": {
     "restricted": false,
@@ -987,7 +1008,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "paras": {
     "restricted": false,
@@ -1042,7 +1064,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "venonat": {
     "restricted": false,
@@ -1085,7 +1108,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "diglett": {
     "restricted": false,
@@ -1128,7 +1152,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "diglettalola": {
     "restricted": false,
@@ -1172,7 +1197,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "meowth": {
     "restricted": false,
@@ -1219,7 +1245,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "meowthalola": {
     "restricted": false,
@@ -1268,7 +1295,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "meowthgalar": {
     "restricted": false,
@@ -1315,7 +1343,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "psyduck": {
     "restricted": false,
@@ -1359,7 +1388,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mankey": {
     "restricted": false,
@@ -1400,7 +1430,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "growlithe": {
     "restricted": false,
@@ -1442,7 +1473,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "growlithehisui": {
     "restricted": false,
@@ -1485,7 +1517,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "poliwag": {
     "restricted": false,
@@ -1527,7 +1560,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "abra": {
     "restricted": false,
@@ -1570,7 +1604,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "machop": {
     "restricted": false,
@@ -1617,7 +1652,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "bellsprout": {
     "restricted": false,
@@ -1662,7 +1698,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tentacool": {
     "restricted": false,
@@ -1707,7 +1744,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "geodude": {
     "restricted": false,
@@ -1752,7 +1790,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "geodudealola": {
     "restricted": false,
@@ -1797,7 +1836,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "ponyta": {
     "restricted": false,
@@ -1842,7 +1882,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "ponytagalar": {
     "restricted": false,
@@ -1891,7 +1932,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "slowpoke": {
     "restricted": false,
@@ -1938,7 +1980,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "slowpokegalar": {
     "restricted": false,
@@ -1980,7 +2023,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "magnemite": {
     "restricted": false,
@@ -2022,7 +2066,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "farfetchd": {
     "restricted": false,
@@ -2071,7 +2116,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "farfetchdgalar": {
     "restricted": false,
@@ -2120,7 +2166,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "doduo": {
     "restricted": false,
@@ -2165,7 +2212,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "seel": {
     "restricted": false,
@@ -2209,7 +2257,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "grimer": {
     "restricted": false,
@@ -2251,7 +2300,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "grimeralola": {
     "restricted": false,
@@ -2295,7 +2345,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shellder": {
     "restricted": false,
@@ -2339,7 +2390,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "gastly": {
     "restricted": false,
@@ -2385,7 +2437,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "onix": {
     "restricted": false,
@@ -2430,7 +2483,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "drowzee": {
     "restricted": false,
@@ -2473,7 +2527,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "krabby": {
     "restricted": false,
@@ -2522,7 +2577,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "voltorb": {
     "restricted": false,
@@ -2564,7 +2620,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "voltorbhisui": {
     "restricted": false,
@@ -2607,7 +2664,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "exeggcute": {
     "restricted": false,
@@ -2650,7 +2708,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cubone": {
     "restricted": false,
@@ -2693,7 +2752,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tyrogue": {
     "restricted": false,
@@ -2734,7 +2794,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "lickitung": {
     "restricted": false,
@@ -2777,7 +2838,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "koffing": {
     "restricted": false,
@@ -2820,7 +2882,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rhyhorn": {
     "restricted": false,
@@ -2864,7 +2927,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "happiny": {
     "restricted": false,
@@ -2906,7 +2970,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tangela": {
     "restricted": false,
@@ -2947,7 +3012,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "kanga": {
     "restricted": false,
@@ -3114,7 +3180,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "horsea": {
     "restricted": false,
@@ -3159,7 +3226,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "goldeen": {
     "restricted": false,
@@ -3210,7 +3278,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "staryu": {
     "restricted": false,
@@ -3263,7 +3332,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mimejr": {
     "restricted": false,
@@ -3312,7 +3382,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "smoochum": {
     "restricted": false,
@@ -3354,7 +3425,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "elekid": {
     "restricted": false,
@@ -3396,7 +3468,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "magby": {
     "restricted": false,
@@ -3449,7 +3522,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "magikarp": {
     "restricted": false,
@@ -3494,7 +3568,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "ditto": {
     "restricted": false,
@@ -3536,7 +3611,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "eevee": {
     "restricted": false,
@@ -3577,7 +3653,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "eeveestarter": {
     "restricted": false,
@@ -3618,7 +3695,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "porygon": {
     "restricted": false,
@@ -3662,7 +3740,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "omanyte": {
     "restricted": false,
@@ -3706,7 +3785,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "kabuto": {
     "restricted": false,
@@ -3750,7 +3830,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "munchlax": {
     "restricted": false,
@@ -3792,7 +3873,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "dratini": {
     "restricted": false,
@@ -3838,7 +3920,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mew": {
     "restricted": false,
@@ -3879,7 +3962,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "chikorita": {
     "restricted": false,
@@ -3937,7 +4021,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cyndaquil": {
     "restricted": false,
@@ -3981,7 +4066,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "totodile": {
     "restricted": false,
@@ -4023,7 +4109,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sentret": {
     "restricted": false,
@@ -4064,7 +4151,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "hoothoot": {
     "restricted": false,
@@ -4114,7 +4202,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "ledyba": {
     "restricted": false,
@@ -4159,7 +4248,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "spinarak": {
     "restricted": false,
@@ -4204,7 +4294,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "chinchou": {
     "restricted": false,
@@ -4247,7 +4338,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "togepi": {
     "restricted": false,
@@ -4295,7 +4387,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "natu": {
     "restricted": false,
@@ -4341,7 +4434,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mareep": {
     "restricted": false,
@@ -4384,7 +4478,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "bonsly": {
     "restricted": false,
@@ -4431,7 +4526,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "azurill": {
     "restricted": false,
@@ -4474,7 +4570,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "hoppip": {
     "restricted": false,
@@ -4516,7 +4613,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "aipom": {
     "restricted": false,
@@ -4557,7 +4655,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sunkern": {
     "restricted": false,
@@ -4603,7 +4702,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "yanma": {
     "restricted": false,
@@ -4653,7 +4753,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wooper": {
     "restricted": false,
@@ -4695,7 +4796,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wooperpaldea": {
     "restricted": false,
@@ -4737,7 +4839,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "murkrow": {
     "restricted": false,
@@ -4784,7 +4887,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "misdreavus": {
     "restricted": false,
@@ -4825,7 +4929,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "unown": {
     "restricted": false,
@@ -4886,7 +4991,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wynaut": {
     "restricted": false,
@@ -4927,7 +5033,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "girafarig": {
     "restricted": false,
@@ -4969,7 +5076,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pineco": {
     "restricted": false,
@@ -5012,7 +5120,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "dunsparce": {
     "restricted": false,
@@ -5061,7 +5170,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "gligar": {
     "restricted": false,
@@ -5105,7 +5215,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "snubbull": {
     "restricted": false,
@@ -5150,7 +5261,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "qwilfish": {
     "restricted": false,
@@ -5196,7 +5308,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "qwilfishhisui": {
     "restricted": false,
@@ -5242,7 +5355,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shuckle": {
     "restricted": false,
@@ -5286,7 +5400,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sneasel": {
     "restricted": false,
@@ -5328,7 +5443,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sneaselhisui": {
     "restricted": false,
@@ -5371,7 +5487,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "teddiursa": {
     "restricted": false,
@@ -5415,7 +5532,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "slugma": {
     "restricted": false,
@@ -5459,7 +5577,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "swinub": {
     "restricted": false,
@@ -5502,7 +5621,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "corsola": {
     "restricted": false,
@@ -5545,7 +5665,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "corsolagalar": {
     "restricted": false,
@@ -5585,7 +5706,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "remoraid": {
     "restricted": false,
@@ -5627,7 +5749,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "delibird": {
     "restricted": false,
@@ -5674,7 +5797,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mantyke": {
     "restricted": false,
@@ -5720,7 +5844,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "houndour": {
     "restricted": false,
@@ -5765,7 +5890,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "phanpy": {
     "restricted": false,
@@ -5811,7 +5937,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "stantler": {
     "restricted": false,
@@ -5853,7 +5980,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "smeargle": {
     "restricted": false,
@@ -5899,7 +6027,8 @@
       "powertrip",
       "shellsmash",
       "direclaw"
-    ]
+    ],
+    "requiredItem": ""
   },
   "larvitar": {
     "restricted": false,
@@ -5945,7 +6074,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "celebi": {
     "restricted": false,
@@ -5991,7 +6121,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "treecko": {
     "restricted": false,
@@ -6039,7 +6170,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "torchic": {
     "restricted": false,
@@ -6086,7 +6218,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mudkip": {
     "restricted": false,
@@ -6130,7 +6263,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "poochyena": {
     "restricted": false,
@@ -6181,7 +6315,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "zigzagoon": {
     "restricted": false,
@@ -6223,7 +6358,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "zigzagoongalar": {
     "restricted": false,
@@ -6267,7 +6403,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wurmple": {
     "restricted": false,
@@ -6313,7 +6450,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "lotad": {
     "restricted": false,
@@ -6355,7 +6493,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "seedot": {
     "restricted": false,
@@ -6397,7 +6536,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "taillow": {
     "restricted": false,
@@ -6442,7 +6582,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wingull": {
     "restricted": false,
@@ -6486,7 +6627,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "ralts": {
     "restricted": false,
@@ -6529,7 +6671,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "surskit": {
     "restricted": false,
@@ -6573,7 +6716,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shroomish": {
     "restricted": false,
@@ -6619,7 +6763,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "slakoth": {
     "restricted": false,
@@ -6660,7 +6805,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "nincada": {
     "restricted": false,
@@ -6704,7 +6850,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "whismur": {
     "restricted": false,
@@ -6753,7 +6900,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "makuhita": {
     "restricted": false,
@@ -6796,7 +6944,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "nosepass": {
     "restricted": false,
@@ -6838,7 +6987,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "skitty": {
     "restricted": false,
@@ -6880,7 +7030,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sableye": {
     "restricted": false,
@@ -6927,7 +7078,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mawile": {
     "restricted": false,
@@ -6973,7 +7125,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "aron": {
     "restricted": false,
@@ -7020,7 +7173,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "meditite": {
     "restricted": false,
@@ -7063,7 +7217,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "electrike": {
     "restricted": false,
@@ -7108,7 +7263,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "plusle": {
     "restricted": false,
@@ -7150,7 +7306,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "minun": {
     "restricted": false,
@@ -7192,7 +7349,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "volbeat": {
     "restricted": false,
@@ -7238,7 +7396,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "illumise": {
     "restricted": false,
@@ -7283,7 +7442,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "gulpin": {
     "restricted": false,
@@ -7326,7 +7486,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "carvanha": {
     "restricted": false,
@@ -7370,7 +7531,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wailmer": {
     "restricted": false,
@@ -7412,7 +7574,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "numel": {
     "restricted": false,
@@ -7456,7 +7619,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "spoink": {
     "restricted": false,
@@ -7500,7 +7664,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "spinda": {
     "restricted": false,
@@ -7542,7 +7707,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "trapinch": {
     "restricted": false,
@@ -7589,7 +7755,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cacnea": {
     "restricted": false,
@@ -7632,7 +7799,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "swablu": {
     "restricted": false,
@@ -7678,7 +7846,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "barboach": {
     "restricted": false,
@@ -7724,7 +7893,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "corphish": {
     "restricted": false,
@@ -7766,7 +7936,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "baltoy": {
     "restricted": false,
@@ -7812,7 +7983,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "lileep": {
     "restricted": false,
@@ -7858,7 +8030,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "anorith": {
     "restricted": false,
@@ -7902,7 +8075,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "feebas": {
     "restricted": false,
@@ -7949,7 +8123,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "castform": {
     "restricted": false,
@@ -7991,7 +8166,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "castformsunny": {
     "restricted": false,
@@ -8033,7 +8209,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "castformsnowy": {
     "restricted": false,
@@ -8075,7 +8252,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "castformrainy": {
     "restricted": false,
@@ -8117,7 +8295,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "kecleon": {
     "restricted": false,
@@ -8165,7 +8344,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shuppet": {
     "restricted": false,
@@ -8213,7 +8393,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "duskull": {
     "restricted": false,
@@ -8255,7 +8436,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "chingling": {
     "restricted": false,
@@ -8304,7 +8486,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "snorunt": {
     "restricted": false,
@@ -8345,7 +8528,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "spheal": {
     "restricted": false,
@@ -8390,7 +8574,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "clamperl": {
     "restricted": false,
@@ -8435,7 +8620,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "luvdisc": {
     "restricted": false,
@@ -8480,7 +8666,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "bagon": {
     "restricted": false,
@@ -8526,7 +8713,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "beldum": {
     "restricted": false,
@@ -8569,7 +8757,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "jirachi": {
     "restricted": false,
@@ -8611,7 +8800,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "turtwig": {
     "restricted": false,
@@ -8654,7 +8844,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "chimchar": {
     "restricted": false,
@@ -8697,7 +8888,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "piplup": {
     "restricted": false,
@@ -8740,7 +8932,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "starly": {
     "restricted": false,
@@ -8793,7 +8986,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "bidoof": {
     "restricted": false,
@@ -8836,7 +9030,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "kricketot": {
     "restricted": false,
@@ -8883,7 +9078,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shinx": {
     "restricted": false,
@@ -8929,7 +9125,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "budew": {
     "restricted": false,
@@ -8976,7 +9173,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cranidos": {
     "restricted": false,
@@ -9021,7 +9219,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shieldon": {
     "restricted": false,
@@ -9064,7 +9263,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "burmy": {
     "restricted": false,
@@ -9109,7 +9309,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "burmysandy": {
     "restricted": false,
@@ -9155,7 +9356,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "burmytrash": {
     "restricted": false,
@@ -9202,7 +9404,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "combee": {
     "restricted": false,
@@ -9249,7 +9452,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pachirisu": {
     "restricted": false,
@@ -9291,7 +9495,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "buizel": {
     "restricted": false,
@@ -9333,7 +9538,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cherubi": {
     "restricted": false,
@@ -9375,7 +9581,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shellos": {
     "restricted": false,
@@ -9418,7 +9625,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "drifloon": {
     "restricted": false,
@@ -9462,7 +9670,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "buneary": {
     "restricted": false,
@@ -9508,7 +9717,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "glameow": {
     "restricted": false,
@@ -9551,7 +9761,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "stunky": {
     "restricted": false,
@@ -9593,7 +9804,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "bronzor": {
     "restricted": false,
@@ -9635,7 +9847,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "chatot": {
     "restricted": false,
@@ -9682,7 +9895,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "gible": {
     "restricted": false,
@@ -9728,7 +9942,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "riolu": {
     "restricted": false,
@@ -9771,7 +9986,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "hippopotas": {
     "restricted": false,
@@ -9812,7 +10028,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "skorupi": {
     "restricted": false,
@@ -9856,7 +10073,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "croagunk": {
     "restricted": false,
@@ -9898,7 +10116,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "finneon": {
     "restricted": false,
@@ -9939,7 +10158,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "snover": {
     "restricted": false,
@@ -9983,7 +10203,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rotom": {
     "restricted": false,
@@ -10031,7 +10252,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "phione": {
     "restricted": false,
@@ -10074,7 +10296,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shaymin": {
     "restricted": false,
@@ -10115,7 +10338,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "victini": {
     "restricted": false,
@@ -10161,7 +10385,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "snivy": {
     "restricted": false,
@@ -10204,7 +10429,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tepig": {
     "restricted": false,
@@ -10250,7 +10476,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "oshawott": {
     "restricted": false,
@@ -10291,7 +10518,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "patrat": {
     "restricted": false,
@@ -10336,7 +10564,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "lillipup": {
     "restricted": false,
@@ -10378,7 +10607,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "purrloin": {
     "restricted": false,
@@ -10433,7 +10663,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pansage": {
     "restricted": false,
@@ -10480,7 +10711,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pansear": {
     "restricted": false,
@@ -10528,7 +10760,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "panpour": {
     "restricted": false,
@@ -10575,7 +10808,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "munna": {
     "restricted": false,
@@ -10624,7 +10858,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pidove": {
     "restricted": false,
@@ -10671,7 +10906,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "blitzle": {
     "restricted": false,
@@ -10713,7 +10949,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "roggenrola": {
     "restricted": false,
@@ -10756,7 +10993,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "woobat": {
     "restricted": false,
@@ -10804,7 +11042,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "drilbur": {
     "restricted": false,
@@ -10849,7 +11088,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "timburr": {
     "restricted": false,
@@ -10893,7 +11133,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tympole": {
     "restricted": false,
@@ -10941,7 +11182,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sewaddle": {
     "restricted": false,
@@ -10983,7 +11225,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "venipede": {
     "restricted": false,
@@ -11033,7 +11276,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cottonee": {
     "restricted": false,
@@ -11076,7 +11320,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "petilil": {
     "restricted": false,
@@ -11117,7 +11362,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "basculin": {
     "restricted": false,
@@ -11158,7 +11404,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "basculinbluestriped": {
     "restricted": false,
@@ -11199,7 +11446,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "basculinwhitestriped": {
     "restricted": false,
@@ -11240,7 +11488,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sandile": {
     "restricted": false,
@@ -11284,7 +11533,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "darumaka": {
     "restricted": false,
@@ -11329,7 +11579,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "darumakagalar": {
     "restricted": false,
@@ -11372,7 +11623,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "dwebble": {
     "restricted": false,
@@ -11417,7 +11669,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "scraggy": {
     "restricted": false,
@@ -11461,7 +11714,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "yamask": {
     "restricted": false,
@@ -11508,7 +11762,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "yamaskgalar": {
     "restricted": false,
@@ -11560,7 +11815,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tirtouga": {
     "restricted": false,
@@ -11604,7 +11860,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "archen": {
     "restricted": false,
@@ -11649,7 +11906,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "trubbish": {
     "restricted": false,
@@ -11694,7 +11952,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "zorua": {
     "restricted": false,
@@ -11737,7 +11996,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "zoruahisui": {
     "restricted": false,
@@ -11779,7 +12039,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "minccino": {
     "restricted": false,
@@ -11821,7 +12082,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "gothita": {
     "restricted": false,
@@ -11862,7 +12124,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "solosis": {
     "restricted": false,
@@ -11904,7 +12167,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "ducklett": {
     "restricted": false,
@@ -11948,7 +12212,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "vanillite": {
     "restricted": false,
@@ -11990,7 +12255,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "deerling": {
     "restricted": false,
@@ -12033,7 +12299,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "emolga": {
     "restricted": false,
@@ -12078,7 +12345,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "karrablast": {
     "restricted": false,
@@ -12120,7 +12388,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "foongus": {
     "restricted": false,
@@ -12166,7 +12435,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "frillish": {
     "restricted": false,
@@ -12209,7 +12479,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "joltik": {
     "restricted": false,
@@ -12253,7 +12524,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "ferroseed": {
     "restricted": false,
@@ -12296,7 +12568,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "klink": {
     "restricted": false,
@@ -12347,7 +12620,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tynamo": {
     "restricted": false,
@@ -12396,7 +12670,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "elgyem": {
     "restricted": false,
@@ -12439,7 +12714,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "litwick": {
     "restricted": false,
@@ -12484,7 +12760,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "axew": {
     "restricted": false,
@@ -12528,7 +12805,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cubchoo": {
     "restricted": false,
@@ -12569,7 +12847,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shelmet": {
     "restricted": false,
@@ -12613,7 +12892,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mienfoo": {
     "restricted": false,
@@ -12655,7 +12935,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "golett": {
     "restricted": false,
@@ -12701,7 +12982,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pawniard": {
     "restricted": false,
@@ -12743,7 +13025,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rufflet": {
     "restricted": false,
@@ -12787,7 +13070,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "vullaby": {
     "restricted": false,
@@ -12831,7 +13115,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "deino": {
     "restricted": false,
@@ -12877,7 +13162,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "larvesta": {
     "restricted": false,
@@ -12922,7 +13208,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "chespin": {
     "restricted": false,
@@ -12967,7 +13254,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "fennekin": {
     "restricted": false,
@@ -13011,7 +13299,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "froakie": {
     "restricted": false,
@@ -13057,7 +13346,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "bunnelby": {
     "restricted": false,
@@ -13100,7 +13390,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "fletchling": {
     "restricted": false,
@@ -13146,7 +13437,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "scatterbug": {
     "restricted": false,
@@ -13189,7 +13481,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "litleo": {
     "restricted": false,
@@ -13240,7 +13533,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "flabebe": {
     "restricted": false,
@@ -13295,7 +13589,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "skiddo": {
     "restricted": false,
@@ -13339,7 +13634,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pancham": {
     "restricted": false,
@@ -13384,7 +13680,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "espurr": {
     "restricted": false,
@@ -13435,7 +13732,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "honedge": {
     "restricted": false,
@@ -13480,7 +13778,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "spritzee": {
     "restricted": false,
@@ -13525,7 +13824,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "swirlix": {
     "restricted": false,
@@ -13570,7 +13870,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "inkay": {
     "restricted": false,
@@ -13621,7 +13922,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "binacle": {
     "restricted": false,
@@ -13668,7 +13970,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "skrelp": {
     "restricted": false,
@@ -13711,7 +14014,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "clauncher": {
     "restricted": false,
@@ -13753,7 +14057,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "helioptile": {
     "restricted": false,
@@ -13799,7 +14104,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tyrunt": {
     "restricted": false,
@@ -13846,7 +14152,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "amaura": {
     "restricted": false,
@@ -13892,7 +14199,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "dedenne": {
     "restricted": false,
@@ -13937,7 +14245,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "carbink": {
     "restricted": false,
@@ -13980,7 +14289,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "goomy": {
     "restricted": false,
@@ -14025,7 +14335,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "klefki": {
     "restricted": false,
@@ -14069,7 +14380,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "phantump": {
     "restricted": false,
@@ -14116,7 +14428,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pumpkaboosmall": {
     "restricted": false,
@@ -14166,7 +14479,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "bergmite": {
     "restricted": false,
@@ -14208,7 +14522,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "noibat": {
     "restricted": false,
@@ -14256,7 +14571,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "hoopa": {
     "restricted": false,
@@ -14301,7 +14617,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rowlet": {
     "restricted": false,
@@ -14343,7 +14660,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "litten": {
     "restricted": false,
@@ -14385,7 +14703,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "popplio": {
     "restricted": false,
@@ -14427,7 +14746,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pikipek": {
     "restricted": false,
@@ -14469,7 +14789,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "yungoos": {
     "restricted": false,
@@ -14510,7 +14831,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "grubbin": {
     "restricted": false,
@@ -14552,7 +14874,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "crabrawler": {
     "restricted": false,
@@ -14594,7 +14917,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cutiefly": {
     "restricted": false,
@@ -14636,7 +14960,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rockruff": {
     "restricted": false,
@@ -14678,7 +15003,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mareanie": {
     "restricted": false,
@@ -14720,7 +15046,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mudbray": {
     "restricted": false,
@@ -14762,7 +15089,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "dewpider": {
     "restricted": false,
@@ -14804,7 +15132,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "fomantis": {
     "restricted": false,
@@ -14845,7 +15174,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "morelull": {
     "restricted": false,
@@ -14888,7 +15218,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "salandit": {
     "restricted": false,
@@ -14930,7 +15261,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "stufful": {
     "restricted": false,
@@ -14972,7 +15304,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "bounsweet": {
     "restricted": false,
@@ -15013,7 +15346,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "comfey": {
     "restricted": false,
@@ -15054,7 +15388,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wimpod": {
     "restricted": false,
@@ -15096,7 +15431,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sandygast": {
     "restricted": false,
@@ -15138,7 +15474,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pyukumuku": {
     "restricted": false,
@@ -15179,7 +15516,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "komala": {
     "restricted": false,
@@ -15221,7 +15559,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "togedemaru": {
     "restricted": false,
@@ -15263,7 +15602,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mimikyu": {
     "restricted": false,
@@ -15306,7 +15646,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "mimikyubusted": {
     "restricted": false,
@@ -15349,7 +15690,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "jangmoo": {
     "restricted": false,
@@ -15391,7 +15733,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cosmog": {
     "restricted": false,
@@ -15454,7 +15797,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "marshadow": {
     "restricted": false,
@@ -15496,7 +15840,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "poipole": {
     "restricted": false,
@@ -15538,7 +15883,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "meltan": {
     "restricted": false,
@@ -15579,7 +15925,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "grookey": {
     "restricted": false,
@@ -15622,7 +15969,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "scorbunny": {
     "restricted": false,
@@ -15666,7 +16014,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sobble": {
     "restricted": false,
@@ -15709,7 +16058,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "skwovet": {
     "restricted": false,
@@ -15751,7 +16101,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rookidee": {
     "restricted": false,
@@ -15793,7 +16144,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "blipbug": {
     "restricted": false,
@@ -15842,7 +16194,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "nickit": {
     "restricted": false,
@@ -15897,7 +16250,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "gossifleur": {
     "restricted": false,
@@ -15939,7 +16293,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wooloo": {
     "restricted": false,
@@ -15982,7 +16337,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "chewtle": {
     "restricted": false,
@@ -16024,7 +16380,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "yamper": {
     "restricted": false,
@@ -16072,7 +16429,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rolycoly": {
     "restricted": false,
@@ -16116,7 +16474,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "applin": {
     "restricted": false,
@@ -16160,7 +16519,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "silicobra": {
     "restricted": false,
@@ -16201,7 +16561,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "arrokuda": {
     "restricted": false,
@@ -16242,7 +16603,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "toxel": {
     "restricted": false,
@@ -16286,7 +16648,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sizzlipede": {
     "restricted": false,
@@ -16329,7 +16692,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "clobbopus": {
     "restricted": false,
@@ -16379,7 +16743,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sinistea": {
     "restricted": false,
@@ -16421,7 +16786,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "poltchageist": {
     "restricted": false,
@@ -16465,7 +16831,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "hatenna": {
     "restricted": false,
@@ -16509,7 +16876,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "impidimp": {
     "restricted": false,
@@ -16553,7 +16921,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "milcery": {
     "restricted": false,
@@ -16594,7 +16963,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "flink": {
     "restricted": false,
@@ -16702,7 +17072,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pincurchin": {
     "restricted": false,
@@ -16743,7 +17114,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "snom": {
     "restricted": false,
@@ -16787,7 +17159,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "morpeko": {
     "restricted": false,
@@ -16830,7 +17203,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "morpekohangry": {
     "restricted": false,
@@ -16873,7 +17247,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cufant": {
     "restricted": false,
@@ -16917,7 +17292,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "dreepy": {
     "restricted": false,
@@ -16965,7 +17341,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "kubfu": {
     "restricted": false,
@@ -17008,7 +17385,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "sprigatito": {
     "restricted": false,
@@ -17052,7 +17430,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "fuecoco": {
     "restricted": false,
@@ -17095,7 +17474,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "quaxly": {
     "restricted": false,
@@ -17143,7 +17523,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "lechonk": {
     "restricted": false,
@@ -17193,7 +17574,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tarountula": {
     "restricted": false,
@@ -17234,7 +17616,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "nymble": {
     "restricted": false,
@@ -17280,7 +17663,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pawmi": {
     "restricted": false,
@@ -17323,7 +17707,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tandemaus": {
     "restricted": false,
@@ -17364,7 +17749,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "fidough": {
     "restricted": false,
@@ -17414,7 +17800,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "smoliv": {
     "restricted": false,
@@ -17456,7 +17843,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "nacli": {
     "restricted": false,
@@ -17499,13 +17887,13 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "charcadet": {
     "restricted": false,
     "types": [
-      "Fire",
-      "Psychic"
+      "Fire"
     ],
     "abilities": {
       "0": "Flash Fire",
@@ -17523,6 +17911,7 @@
     "addmoves": [
       "windpulse",
       "futuresight",
+      "psychic",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
@@ -17543,7 +17932,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tadbulb": {
     "restricted": false,
@@ -17585,7 +17975,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wattrel": {
     "restricted": false,
@@ -17629,7 +18020,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "maschiff": {
     "restricted": false,
@@ -17674,7 +18066,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "shroodle": {
     "restricted": false,
@@ -17732,7 +18125,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "bramblin": {
     "restricted": false,
@@ -17774,7 +18168,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "toedscool": {
     "restricted": false,
@@ -17817,7 +18212,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "capsakid": {
     "restricted": false,
@@ -17870,7 +18266,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "rellor": {
     "restricted": false,
@@ -17912,7 +18309,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "flittle": {
     "restricted": false,
@@ -17953,7 +18351,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tinkatink": {
     "restricted": false,
@@ -18001,7 +18400,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "wiglett": {
     "restricted": false,
@@ -18042,7 +18442,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "finizen": {
     "restricted": false,
@@ -18084,7 +18485,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "varoom": {
     "restricted": false,
@@ -18129,7 +18531,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "glimmet": {
     "restricted": false,
@@ -18171,7 +18574,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "greavard": {
     "restricted": false,
@@ -18225,7 +18629,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "cetoddle": {
     "restricted": false,
@@ -18273,7 +18678,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tatsugiri": {
     "restricted": false,
@@ -18324,7 +18730,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tatsugiridroopy": {
     "restricted": false,
@@ -18375,7 +18782,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "tatsugiristretchy": {
     "restricted": false,
@@ -18426,7 +18834,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "frigibax": {
     "restricted": false,
@@ -18471,7 +18880,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "gimmighoul": {
     "restricted": false,
@@ -18515,7 +18925,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "gimmighoulroaming": {
     "restricted": false,
@@ -18559,7 +18970,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "terapagos": {
     "restricted": false,
@@ -18567,7 +18979,7 @@
       "Normal"
     ],
     "abilities": {
-      "0": "Tera Shift",
+      "0": "Multiscale",
       "1": "Adaptability",
       "H": "Protean"
     },
@@ -18600,7 +19012,8 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   },
   "pecharunt": {
     "restricted": false,
@@ -18644,6 +19057,7 @@
       "hiddenpowerwater",
       "hiddenpowerastral"
     ],
-    "rmmoves": []
+    "rmmoves": [],
+    "requiredItem": ""
   }
 }
