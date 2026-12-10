@@ -29306,6 +29306,48 @@
     "rmmoves": [],
     "requiredItem": ""
   },
+  "rotomstereo": {
+    "restricted": false,
+    "types": [
+      "Electric",
+      "Normal"
+    ],
+    "abilities": {
+      "0": "Levitate",
+      "1": "Punk Rock"
+    },
+    "baseStats": {
+      "hp": 54,
+      "atk": 56,
+      "def": 96,
+      "spa": 112,
+      "spd": 112,
+      "spe": 90
+    },
+    "addmoves": [
+      "terablast",
+      "hiddenpower",
+      "hiddenpowerbug",
+      "hiddenpowerdark",
+      "hiddenpowerdragon",
+      "hiddenpowerelectric",
+      "hiddenpowerfighting",
+      "hiddenpowerfire",
+      "hiddenpowerflying",
+      "hiddenpowerghost",
+      "hiddenpowergrass",
+      "hiddenpowerground",
+      "hiddenpowerice",
+      "hiddenpowerpoison",
+      "hiddenpowerpsychic",
+      "hiddenpowerrock",
+      "hiddenpowersteel",
+      "hiddenpowerwater",
+      "hiddenpowerastral"
+    ],
+    "rmmoves": [],
+    "requiredItem": ""
+  },
   "uxie": {
     "restricted": false,
     "types": [
