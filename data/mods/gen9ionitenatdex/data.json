@@ -64892,10 +64892,9 @@
       "Flying"
     ],
     "abilities": {
-      "0": "",
-      "1": "Opportunist",
-      "H": "Early Bird",
-      "S": "Pickup"
+      "0": "Opportunist",
+      "1": "Early Bird",
+      "H": "Pickup"
     },
     "baseStats": {
       "hp": 52,
@@ -64988,10 +64987,9 @@
       "Flying"
     ],
     "abilities": {
-      "0": "",
-      "1": "Opportunist",
-      "H": "Early Bird",
-      "S": "Pickup"
+      "0": "Opportunist",
+      "1": "Early Bird",
+      "H": "Pickup"
     },
     "baseStats": {
       "hp": 102,
@@ -65069,6 +65067,80 @@
       "lockon",
       "rocktomb",
       "smartstrike",
+      "terablast",
+      "hiddenpower",
+      "hiddenpowerbug",
+      "hiddenpowerdark",
+      "hiddenpowerdragon",
+      "hiddenpowerelectric",
+      "hiddenpowerfighting",
+      "hiddenpowerfire",
+      "hiddenpowerflying",
+      "hiddenpowerghost",
+      "hiddenpowergrass",
+      "hiddenpowerground",
+      "hiddenpowerice",
+      "hiddenpowerpoison",
+      "hiddenpowerpsychic",
+      "hiddenpowerrock",
+      "hiddenpowersteel",
+      "hiddenpowerwater",
+      "hiddenpowerastral"
+    ],
+    "rmmoves": [],
+    "requiredItem": ""
+  },
+  "mysteria": {
+    "restricted": false,
+    "types": [
+      "Grass",
+      "Poison"
+    ],
+    "abilities": {
+      "0": "Flower Veil",
+      "1": "Lingering Aroma",
+      "H": "Effect Spore"
+    },
+    "baseStats": {
+      "hp": 131,
+      "atk": 66,
+      "def": 81,
+      "spa": 127,
+      "spd": 64,
+      "spe": 131
+    },
+    "addmoves": [
+      "clearsmog",
+      "earthpower",
+      "energyball",
+      "facade",
+      "gigadrain",
+      "gunkshot",
+      "knockoff",
+      "leafblade",
+      "leafstorm",
+      "leechseed",
+      "meteorbeam",
+      "mysticalfire",
+      "poisonjab",
+      "protect",
+      "recover",
+      "rest",
+      "scorchingsands",
+      "seedbomb",
+      "sleeptalk",
+      "sludgebomb",
+      "substitute",
+      "terablast",
+      "toxic",
+      "toxicspikes",
+      "acidspray",
+      "bulletseed",
+      "endure",
+      "helpinghand",
+      "recycle",
+      "stockpile",
+      "takedown",
       "terablast",
       "hiddenpower",
       "hiddenpowerbug",
