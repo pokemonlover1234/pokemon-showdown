@@ -6828,7 +6828,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		num: 351,
 		name: "Castform-Nightly",
 		baseSpecies: "Castform",
-		forme: "Eepy",
+		forme: "Nightly",
 		types: ["Ghost"],
 		baseStats: { hp: 70, atk: 70, def: 70, spa: 70, spd: 70, spe: 70 },
 		abilities: { 0: "Forecast" },
