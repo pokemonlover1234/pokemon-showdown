@@ -9296,7 +9296,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		num: 479,
 		name: "Rotom-Zapper",
 		baseSpecies: "Rotom",
-		forme: "Stereo",
+		forme: "Zapper",
 		types: ["Electric", "Bug"],
 		gender: "N",
 		baseStats: { hp: 50, atk: 65, def: 107, spa: 105, spd: 107, spe: 86 },
