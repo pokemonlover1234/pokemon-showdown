@@ -6824,7 +6824,7 @@ export const Pokedex: import('../sim/dex-species').SpeciesDataTable = {
 		requiredAbility: "Forecast",
 		battleOnly: "Castform",
 	},
-	castformeepy: {
+	castformnightly: {
 		num: 351,
 		name: "Castform-Nightly",
 		baseSpecies: "Castform",
